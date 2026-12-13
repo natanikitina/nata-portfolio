@@ -78,12 +78,12 @@ window.SITE_DATA = {
         "projects/03/01.jpg": "Bathe in glory 2026. \u00a9 Nata Nikitina",
         "projects/03/02.jpg": "Wet grasses 2026. \u00a9 Nata Nikitina",
         "projects/03/03.jpg": "Hide'n'seek 2026. \u00a9 Nata Nikitina",
-        "projects/03/04.jpg": "Hide'n'seek 2026. \u00a9 Nata Nikitina",
-        "projects/03/05.jpg": "Hide'n'seek 2026. \u00a9 Nata Nikitina",
-        "projects/03/06.jpg": "Hide'n'seek 2026. \u00a9 Nata Nikitina",
-        "projects/03/07.jpg": "Dark matter 2026. \u00a9 Nata Nikitina",
-        "projects/03/08.jpg": "Dark matter 2026. \u00a9 Nata Nikitina",
-        "projects/03/09.jpg": "Hide'n'seek 2026. \u00a9 Nata Nikitina",
+        "projects/03/04.jpg": "Autumn landscape 2026. \u00a9 Nata Nikitina",
+        "projects/03/05.jpg": "Warm rays 2026. \u00a9 Nata Nikitina",
+        "projects/03/06.jpg": "Guelder rose 2026. \u00a9 Nata Nikitina",
+        "projects/03/07.jpg": "Flood 2026. \u00a9 Nata Nikitina",
+        "projects/03/08.jpg": "Above the river 2026. \u00a9 Nata Nikitina",
+        "projects/03/09.jpg": "Dark forest 2026. \u00a9 Nata Nikitina",
         "projects/03/10.jpg": "A picturesque clearing 2026. \u00a9 Nata Nikitina"
       },
       "captions_en": {},
@@ -102,7 +102,9 @@ window.SITE_DATA = {
         "projects/04/05.jpg",
         "projects/04/06.jpg",
         "projects/04/07.jpg",
-        "projects/04/08.jpg"
+        "projects/04/08.jpg",
+        "projects/04/09.jpg",
+        "projects/04/10.jpg"
       ],
       "captions": {
         "projects/04/01.jpg": "Gatchina 2026. \u00a9 Nata Nikitina",
@@ -112,7 +114,9 @@ window.SITE_DATA = {
         "projects/04/05.jpg": "Gatchina 2026. \u00a9 Nata Nikitina",
         "projects/04/06.jpg": "Gatchina 2026. \u00a9 Nata Nikitina",
         "projects/04/07.jpg": "Gatchina 2026. \u00a9 Nata Nikitina",
-        "projects/04/08.jpg": "Gatchina 2026. \u00a9 Nata Nikitina"
+        "projects/04/08.jpg": "Gatchina 2026. \u00a9 Nata Nikitina",
+        "projects/04/09.jpg": "Gatchina 2026. \u00a9 Nata Nikitina",
+        "projects/04/10.jpg": "Flower bed 2026. \u00a9 Nata Nikitina"
       },
       "captions_en": {},
       "description": "\u0421\u043e\u0431\u043e\u0440\u043d\u0430\u044f \u0443\u043b\u0438\u0446\u0430 \u0432 \u0413\u0430\u0442\u0447\u0438\u043d\u0435",
@@ -129,13 +133,115 @@ window.SITE_DATA = {
         "projects/05/04.jpg"
       ],
       "captions": {
-        "projects/05/01.jpg": "Almost flowers 2026. \u00a9 Nata Nikitina",
-        "projects/05/02.jpg": "Dark matter 2026. \u00a9 Nata Nikitina",
-        "projects/05/03.jpg": "Dark matter 2026. \u00a9 Nata Nikitina",
-        "projects/05/04.jpg": "Dark matter 2026. \u00a9 Nata Nikitina"
+        "projects/05/01.jpg": "Swans 2026. \u00a9 Nata Nikitina",
+        "projects/05/02.jpg": "Crossing 2026. \u00a9 Nata Nikitina",
+        "projects/05/03.jpg": "Meadow 2026. \u00a9 Nata Nikitina",
+        "projects/05/04.jpg": "Broken Flowers 2026. \u00a9 Nata Nikitina"
       },
       "captions_en": {},
-      "description": "\u0424\u043e\u0442\u043e\u0433\u0440\u0430\u0444\u0438\u0438 \u043d\u0430 \u0440\u0430\u0441\u043f\u0440\u0435\u0434\u0435\u043b\u0435\u043d\u0438\u0435",
+      "description": "\u042d\u043a\u0441\u043f\u0435\u0440\u0438\u043c\u0435\u043d\u0442\u0430\u043b\u044c\u043d\u044b\u0435 \u0444\u043e\u0442\u043e\u0433\u0440\u0430\u0444\u0438\u0438",
+      "description_en": ""
+    },
+    {
+      "name": "06",
+      "title": "Black & White",
+      "title_en": "",
+      "images": [
+        "projects/06/01.jpg",
+        "projects/06/02.jpg",
+        "projects/06/03.jpg",
+        "projects/06/04.jpg",
+        "projects/06/05.jpg"
+      ],
+      "captions": {
+        "projects/06/01.jpg": "After the marathon 2026. \u00a9 Nata Nikitina",
+        "projects/06/02.jpg": "Crossroads 2026. \u00a9 Nata Nikitina",
+        "projects/06/03.jpg": "Dogfriendly 2026. \u00a9 Nata Nikitina",
+        "projects/06/04.jpg": "Expectation 2026. \u00a9 Nata Nikitina",
+        "projects/06/05.jpg": "A sudden rain 2026. \u00a9 Nata Nikitina"
+      },
+      "captions_en": {},
+      "description": "\u041d\u0435\u0441\u043a\u043e\u043b\u044c\u043a\u043e \u0447\u0451\u0440\u043d\u043e-\u0431\u0435\u043b\u044b\u0445 \u0444\u043e\u0442\u043e\u0433\u0440\u0430\u0444\u0438\u0439",
+      "description_en": ""
+    },
+    {
+      "name": "07",
+      "title": "IN FOCUS",
+      "title_en": "",
+      "images": [
+        "projects/07/01.jpg",
+        "projects/07/02.jpg",
+        "projects/07/03.jpg",
+        "projects/07/04.jpg"
+      ],
+      "captions": {
+        "projects/07/01.jpg": "A second before 2026. \u00a9 Nata Nikitina",
+        "projects/07/02.jpg": "Crystal pitcher 2026. \u00a9 Nata Nikitina",
+        "projects/07/03.jpg": "Red balloons 2026. \u00a9 Nata Nikitina",
+        "projects/07/04.jpg": "An old piano 2026. \u00a9 Nata Nikitina"
+      },
+      "captions_en": {},
+      "description": "\u041a\u043e\u043c\u043f\u043e\u0437\u0438\u0446\u0438\u0438 \u0438 \u043e\u0431\u044a\u0435\u043a\u0442\u044b",
+      "description_en": ""
+    },
+    {
+      "name": "08",
+      "title": "PORTRAITS",
+      "title_en": "",
+      "images": [
+        "projects/08/01.jpg",
+        "projects/08/02.jpg",
+        "projects/08/03.jpg",
+        "projects/08/04.jpg",
+        "projects/08/05.jpg",
+        "projects/08/06.jpg",
+        "projects/08/07.jpg",
+        "projects/08/08.jpg",
+        "projects/08/09.jpg",
+        "projects/08/10.jpg"
+      ],
+      "captions": {
+        "projects/08/01.jpg": "Maxim 2026. \u00a9 Nata Nikitina",
+        "projects/08/02.jpg": "Wet grasses 2026. \u00a9 Nata Nikitina",
+        "projects/08/03.jpg": "Hide'n'seek 2026. \u00a9 Nata Nikitina",
+        "projects/08/04.jpg": "Hide'n'seek 2026. \u00a9 Nata Nikitina",
+        "projects/08/05.jpg": "Hide'n'seek 2026. \u00a9 Nata Nikitina",
+        "projects/08/06.jpg": "Hide'n'seek 2026. \u00a9 Nata Nikitina",
+        "projects/08/07.jpg": "Dark matter 2026. \u00a9 Nata Nikitina",
+        "projects/08/08.jpg": "Above the river 2026. \u00a9 Nata Nikitina",
+        "projects/08/09.jpg": "Hide'n'seek 2026. \u00a9 Nata Nikitina",
+        "projects/08/10.jpg": "Portrait 2026. \u00a9 Nata Nikitina"
+      },
+      "captions_en": {},
+      "description": "\u041f\u043e\u0440\u0442\u0440\u0435\u0442\u044b",
+      "description_en": ""
+    },
+    {
+      "name": "09",
+      "title": "LONG EXPOSURE",
+      "title_en": "",
+      "images": [
+        "projects/09/01.jpg",
+        "projects/09/02.jpg",
+        "projects/09/03.jpg",
+        "projects/09/04.jpg",
+        "projects/09/05.jpg",
+        "projects/09/06.jpg",
+        "projects/09/07.jpg",
+        "projects/09/08.jpg"
+      ],
+      "captions": {
+        "projects/09/01.jpg": "Neon 2026. \u00a9 Nata Nikitina",
+        "projects/09/02.jpg": "Neon 2026. \u00a9 Nata Nikitina",
+        "projects/09/03.jpg": "Neon 2026. \u00a9 Nata Nikitina",
+        "projects/09/04.jpg": "Neon 2026. \u00a9 Nata Nikitina",
+        "projects/09/05.jpg": "Neon 2026. \u00a9 Nata Nikitina",
+        "projects/09/06.jpg": "Neon 2026. \u00a9 Nata Nikitina",
+        "projects/09/07.jpg": "Neon 2026. \u00a9 Nata Nikitina",
+        "projects/09/08.jpg": "Neon 2026. \u00a9 Nata Nikitina"
+      },
+      "captions_en": {},
+      "description": "\u041f\u043e\u0440\u0442\u0440\u0435\u0442\u044b",
       "description_en": ""
     }
   ],
@@ -157,8 +263,8 @@ window.SITE_DATA = {
       "projects/start-feed/12.jpg"
     ],
     "captions": {
-      "projects/start-feed/01.jpg": "Portrait 2026. \u00a9 Nata Nikitina",
-      "projects/start-feed/02.jpg": "Portrait 2026. \u00a9 Nata Nikitina",
+      "projects/start-feed/01.jpg": "Swans 2026. \u00a9 Nata Nikitina",
+      "projects/start-feed/02.jpg": "Meadow 2026. \u00a9 Nata Nikitina",
       "projects/start-feed/03.jpg": "Untitled 2026. \u00a9 Nata Nikitina",
       "projects/start-feed/04.jpg": "Untitled 2026. \u00a9 Nata Nikitina",
       "projects/start-feed/05.jpg": "Untitled 2026. \u00a9 Nata Nikitina",
