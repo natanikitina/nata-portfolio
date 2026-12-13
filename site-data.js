@@ -130,13 +130,15 @@ window.SITE_DATA = {
         "projects/05/01.jpg",
         "projects/05/02.jpg",
         "projects/05/03.jpg",
-        "projects/05/04.jpg"
+        "projects/05/04.jpg",
+        "projects/05/05.jpg"
       ],
       "captions": {
         "projects/05/01.jpg": "Swans 2026. \u00a9 Nata Nikitina",
-        "projects/05/02.jpg": "Crossing 2026. \u00a9 Nata Nikitina",
+        "projects/05/02.jpg": "Silhouette 2026. \u00a9 Nata Nikitina",
         "projects/05/03.jpg": "Meadow 2026. \u00a9 Nata Nikitina",
-        "projects/05/04.jpg": "Broken Flowers 2026. \u00a9 Nata Nikitina"
+        "projects/05/04.jpg": "Black lake 2026. \u00a9 Nata Nikitina",
+        "projects/05/05.jpg": "Broken Flowers 2026. \u00a9 Nata Nikitina"
       },
       "captions_en": {},
       "description": "\u042d\u043a\u0441\u043f\u0435\u0440\u0438\u043c\u0435\u043d\u0442\u0430\u043b\u044c\u043d\u044b\u0435 \u0444\u043e\u0442\u043e\u0433\u0440\u0430\u0444\u0438\u0438",
@@ -144,7 +146,7 @@ window.SITE_DATA = {
     },
     {
       "name": "06",
-      "title": "Black & White",
+      "title": "B&W",
       "title_en": "",
       "images": [
         "projects/06/01.jpg",
