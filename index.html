@@ -40,7 +40,7 @@
     .lightbox-inner { min-height: 100%; padding: 24px clamp(16px, 2vw, 32px); display: flex; flex-direction: column; align-items: center; justify-content: center; }
     .lightbox figure { margin: 0; width: fit-content; max-width: 100%; display: flex; flex-direction: column; align-items: center; }
     .lightbox img { display: block; width: auto; max-width: min(100%, 1500px); max-height: calc(100dvh - 120px); object-fit: contain; }
-    .lightbox figcaption { align-self: center; display: flex; justify-content: space-between; align-items: baseline; gap: 24px; width: var(--photo-width, 100%); max-width: 100%; margin-top: 22px; text-align: left; font-size: 13px; line-height: 1.5; color: #777; }
+    .lightbox figcaption { align-self: flex-start; display: flex; justify-content: space-between; align-items: baseline; gap: 24px; width: var(--photo-width, 100%); max-width: none; margin-top: 22px; margin-left: var(--photo-offset-left, 0px); text-align: left; font-size: 13px; line-height: 1.5; color: #777; }
     .lightbox-caption-text { white-space: pre-wrap; overflow-wrap: anywhere; }
     .lightbox-counter { flex-shrink: 0; white-space: nowrap; }
     .lightbox-close, .lightbox-nav { position: fixed; z-index: 3; border: 0; color: #222; cursor: pointer; }
@@ -119,7 +119,7 @@
       .lightbox figure .lightbox-image { position: absolute; display: block; inset: 0; width: 100%; height: 100%; max-width: none; max-height: none; object-fit: contain; transform: none; }
       /* Rotating only the image keeps its displayed rectangle inside the figure. */
       .lightbox figure.rotate-mobile .lightbox-image { inset: auto; left: 50%; top: 50%; width: var(--mobile-photo-height); height: var(--mobile-photo-width); transform: translate(-50%, -50%) rotate(90deg); }
-      .lightbox figcaption { box-sizing: border-box; position: absolute; top: 0; left: -30px; width: 23px !important; max-width: 23px !important; height: 100%; max-height: 100%; margin: 0 !important; margin-left: 0 !important; padding: 0; align-self: auto !important; display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; writing-mode: vertical-rl; text-align: left; font-size: 12px; line-height: 1.3; overflow: auto; scrollbar-width: none; }
+      .lightbox figcaption { box-sizing: border-box; position: absolute; top: 0; left: -30px; width: 23px !important; max-width: 23px !important; height: 100%; max-height: 100%; margin: 0 !important; margin-left: 0 !important; padding: 0; align-self: auto !important; display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; writing-mode: vertical-rl; text-align: left; font-size: 12px; line-height: 1.3; overflow: hidden; }
       .lightbox figcaption::-webkit-scrollbar { display: none; }
       .lightbox-nav { position: fixed; left: 50%; right: auto; bottom: auto; width: 88px; height: 64px; padding: 0; border: 0; background: transparent; display: grid; place-items: center; color: #222; font-size: 48px; line-height: 1; transform: translate(-50%, -50%) rotate(90deg); }
       .lightbox-prev { top: calc(50% - var(--mobile-half-photo-height, 27dvh) - var(--mobile-nav-gap)); }
@@ -317,10 +317,8 @@
     if (!lightbox.open || !lightboxImage.complete || !lightboxImage.naturalWidth || matchMedia('(max-width: 700px) and (orientation: portrait)').matches) return;
     const photo = lightboxImage.getBoundingClientRect();
     const figure = lightboxImage.closest('figure').getBoundingClientRect();
-    lightboxCaption.style.width = `${photo.width}px`;
-    lightboxCaption.style.maxWidth = 'none';
-    lightboxCaption.style.alignSelf = 'flex-start';
-    lightboxCaption.style.marginLeft = `${photo.left - figure.left}px`;
+    lightbox.style.setProperty('--photo-width', `${photo.width}px`);
+    lightbox.style.setProperty('--photo-offset-left', `${photo.left - figure.left}px`);
     const sideWidth = Math.max(54, Math.floor((lightbox.clientWidth - photo.width) / 2));
     lightbox.style.setProperty('--nav-zone-top', `${Math.max(56, Math.floor(photo.top))}px`);
     lightbox.style.setProperty('--nav-zone-height', `${Math.max(120, Math.floor(photo.height))}px`);
